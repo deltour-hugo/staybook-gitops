@@ -9,4 +9,4 @@ resources:
 images:
 - name: staybook-front
   newName: ghcr.io/deltour-hugo/staybook-front
-  newTag: sha-4a77a1c
+  newTag: sha-75d092c
